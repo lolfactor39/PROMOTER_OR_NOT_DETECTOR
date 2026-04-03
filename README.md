@@ -51,7 +51,7 @@ Raw `log(prediction)` caused NaN losses when predictions hit exactly 0 or 1. Cli
 - Dataset: 106 DNA sequences (promoters and non-promoters)
 - Train/val split: 80/20
 - Loss decreases steadily across epochs (see loss curve below)
-<img src = "loss_graph.png">
+- <img src = "loss_graph.png" width = "300px">
 
 **Current limitations:**
 - No validation accuracy reporting yet (next step)
@@ -60,15 +60,24 @@ Raw `log(prediction)` caused NaN losses when predictions hit exactly 0 or 1. Cli
 
 ## Running the Code
 
+For inference, the model will use the exported numpy weights exported at model_weights.npz.
+
 ```bash
 python main.py
 ```
+
+For training, this command should be used where you can change the number of epochs and learning rate:
+
+```bash
+python .\main.py --train --epochs 3000 --lr 0.001
+```
+
 
 **Requirements:**
 - NumPy
 - Matplotlib
 
-**Dataset:** UCI ML Repository - Promoter Gene Sequences (The dataset is in the file structure as molecular+biology+promoter+gene+sequences/promoters.data)
+**Dataset:** UCI ML Repository - Promoter Gene Sequences (The dataset is in the file structure as `molecular+biology+promoter+gene+sequences/promoters.data`)
 
 ## Implementation Details
 
