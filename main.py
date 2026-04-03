@@ -161,7 +161,7 @@ if __name__ == "__main__":
         value = runModel("model_weights.npz", val[1][0])
         print(f"predicted value for {val[0][0]}: \n{value}")
         print(f"actual output: {True if val[0][1] == 1 else False}")
-        # run all validation samples and calculate accuracy
+        # calculate accuracy
         """correct = 0
         for i in range(len(val)):
             value = runModel("model_weights.npz", val[i][0])
