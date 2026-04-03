@@ -50,7 +50,8 @@ Raw `log(prediction)` caused NaN losses when predictions hit exactly 0 or 1. Cli
 **Training:**
 - Dataset: 106 DNA sequences (promoters and non-promoters)
 - Train/val split: 80/20
-- Loss decreases steadily across epochs (see loss curve)
+- Loss decreases steadily across epochs (see loss curve below)
+<img src = "loss_graph.png">
 
 **Current limitations:**
 - No validation accuracy reporting yet (next step)

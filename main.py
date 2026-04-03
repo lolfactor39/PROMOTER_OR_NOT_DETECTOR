@@ -119,6 +119,7 @@ def trainModel(no_epoch, lr):
     plt.xlabel("x")
     plt.ylabel("y")
     plt.legend()
+    plt.savefig("loss_graph.png")
     plt.show()
 
     np.savez("model_weights.npz",w1=w1, w2=w2, w3=w3,b1=b1, b2=b2, b3=b3)
